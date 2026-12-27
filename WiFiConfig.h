@@ -1,0 +1,13 @@
+#pragma once
+
+/*
+// WIFI NETWORK 1
+#define WIFI_SSID_1 "WIFI_SSID_1"
+#define WIFI_PASSWORD_1 "PASSWORD_1"
+
+// WIFI NETWORK 2
+#define WIFI_SSID_1 "WIFI_SSID_2"
+#define WIFI_PASSWORD_1 "PASSWORD_2"
+*/
+
+
